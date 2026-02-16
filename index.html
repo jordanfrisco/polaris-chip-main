@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="Description" content="Boilerplate for polaris chip">
+  <base href="/">
+
+  <!-- THIS IS WHERE TO ADD STYLES FOR SLOTTED STUFF -->
+  <style>
+    polaris-chip {
+      margin: 16px;
+      --polaris-chip-background-color: azure;
+    }
+    a {
+      margin: 16px;
+      color: rgb(85, 0, 255);
+      background-color: azure;
+      padding: 50px;
+    }
+    p {
+      color: rgb(255, 0, 153);
+      margin: 10px 25px 10px 25px;
+        font-family: "Times New Roman", Times, serif;
+    }
+
+  </style>
+  <title>polaris-chip / my-card</title>
+</head>
+
+<body>
+  <h1>polaris-chip</h1>
+  <!-- this is going to do whatever the tag's defaults are -->
+  <polaris-chip title="News of Record" link="https://psu.edu/"></polaris-chip>
+  <polaris-chip title="Faculty and Staff"></polaris-chip>
+  <polaris-chip title="Sports are the only thing that matter"></polaris-chip>
+  <polaris-chip title="Grants and donations"></polaris-chip>
+
+  <a href="https://psu.edu/" target="_blank">PSU</a>
+
+  
+
+ 
+
+  <h1>my-card</h1>
+
+  <button>Toggle</button>
+  <script>
+    const button = document.querySelector('button');
+    button.addEventListener('click', () => {
+      const card = document.querySelector('my-card');
+      card.fancy = !card.fancy;
+    })
+  </script>
+
+  <my-card
+    title="Rainbow"
+    image="https://wallpapercave.com/wp/jQ9N7Fp.jpg"
+    link = "https://hax.psu.edu/"
+    >
+    <p>
+This image shows a beautiful rainbow.    </p>
+  </my-card>
+
+  <my-card
+    title="Sunset"
+    image="https://www.goodfreephotos.com/albums/united-states/california/san-diego/sunset-over-the-ocean-seascape-in-san-diego-california.jpg"
+    link="https://hax.psu.edu/">
+    <p>
+     Beautiful beach sunset.
+    </p>
+  </my-card>
+  
+  <my-card
+    title="Rainy Day"
+    image="https://i.pinimg.com/474x/a2/a0/b2/a2a0b2e441bcc9a67b3715b5885c2862.jpg"
+    link="https://hax.psu.edu/">
+    <p>
+      A rainy day with a yellow umbrella.
+    </p>
+  </my-card>
+
+  <my-card
+    title="Snow Storm"
+    image="https://cdn.wallpapersafari.com/75/61/TR3avY.jpg"
+    link="https://hax.psu.edu/">
+    <p>
+Beautiful snow storm covering trees.    </p>
+  </my-card>
+
+  <my-card
+    title="Open Field"
+    image="https://thumbs.dreamstime.com/b/road-lane-blue-sky-road-lane-deep-blue-sky-nature-design-99135476.jpg"
+    link="https://hax.psu.edu/">
+    <p>
+An open field on a summer day.     </p>
+  </my-card>
+
+
+  <!-- this is what is bringing in the definition for this tag -->
+  <script type="module" src="./src/polaris-chip.js"></script>
+  <script type="module" src="./src/my-card.js"></script>
+</body>
+
+</html>
